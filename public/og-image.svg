@@ -1,0 +1,23 @@
+<svg width="1200" height="1500" viewBox="0 0 1200 1500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1500" fill="#05060D"/>
+  <g opacity="0.7">
+    <circle cx="240" cy="200" r="340" fill="#39A7FF" fill-opacity="0.14"/>
+    <circle cx="990" cy="340" r="360" fill="#9B5CFF" fill-opacity="0.16"/>
+    <circle cx="630" cy="1270" r="480" fill="#44F5FF" fill-opacity="0.08"/>
+  </g>
+  <rect x="90" y="90" width="1020" height="1320" rx="70" fill="white" fill-opacity="0.035" stroke="white" stroke-opacity="0.11" stroke-width="3"/>
+  <path d="M0 1090C190 1010 376 996 552 1076C760 1170 972 1130 1200 1010V1500H0V1090Z" fill="black" fill-opacity="0.55"/>
+  <g filter="url(#blur)">
+    <ellipse cx="600" cy="610" rx="234" ry="286" fill="white" fill-opacity="0.12"/>
+  </g>
+  <path d="M378 671C382 538 460 430 598 430C735 430 819 537 823 671C828 838 730 934 600 934C470 934 374 838 378 671Z" fill="#D8DCE7" fill-opacity="0.2" stroke="white" stroke-opacity="0.2" stroke-width="3"/>
+  <path d="M332 1160C366 1003 469 918 600 918C731 918 834 1003 868 1160H332Z" fill="#D8DCE7" fill-opacity="0.16" stroke="white" stroke-opacity="0.18" stroke-width="3"/>
+  <path d="M378 536C428 432 523 374 612 385C722 398 796 475 830 579C755 536 683 523 616 540C532 561 457 559 378 536Z" fill="#080A13" stroke="white" stroke-opacity="0.18" stroke-width="3"/>
+  <text x="600" y="1267" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="900" fill="white">Sean Piseth Official</text>
+  <text x="600" y="1330" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="9" fill="#AEEFFF" fill-opacity="0.8">CAMBODIAN DIGITAL CREATOR</text>
+  <defs>
+    <filter id="blur" x="226" y="184" width="748" height="852" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+  </defs>
+</svg>
